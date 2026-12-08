@@ -1,0 +1,3 @@
+Fruits = ['Apple','Banana','Mango','Grapes']
+for i in range(len(Fruits)):
+               print(i+1,Fruits[i])
