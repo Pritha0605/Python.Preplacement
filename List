@@ -1,0 +1,5 @@
+Marks = ["78","85","62","90","71"]
+print("Total no of mark:",Marks)
+print("First mark:",Marks[0])
+print("Last mark:",Marks[4])
+print("Length:",len(Marks))
