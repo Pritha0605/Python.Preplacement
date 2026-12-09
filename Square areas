@@ -1,0 +1,4 @@
+Square_sides = [1,2,3,4,5]
+for i in range(len(Square_sides)):
+    Square_sides[i] = Square_sides[i]**2
+print(Square_sides)
