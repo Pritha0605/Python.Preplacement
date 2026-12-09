@@ -1,0 +1,7 @@
+Python_club = ["Asha", "Ravi", "Meena", "Karan"]
+AI_club = ["Meena", "Divya", "Ravi"]
+both = []
+for i in Python_club:
+    if i in AI_club:
+        both.append(i)
+print(both)
