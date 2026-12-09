@@ -1,0 +1,6 @@
+temp = [31,29,34,36,30]
+max = temp[0]
+for i in temp:
+    if i > max:
+        max = i
+print("Highest:",max)
