@@ -1,0 +1,6 @@
+roll_numbers = ["101", "105", "102", "105", "103", "101"]
+original  = []
+for i in roll_numbers:
+    if i not in original:
+        original.append(i)
+print(original)
