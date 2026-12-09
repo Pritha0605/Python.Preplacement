@@ -1,0 +1,9 @@
+N = [101, 105, 102, 108, 103]
+Roll = 105
+for i in range(len(N)):
+    if(N[i]==Roll):
+        print("index: ",i)
+        break
+
+else:
+    print("Not Found")
