@@ -1,0 +1,4 @@
+list = [4, 2, 4, 7, 4]
+for i in range(len(list)):
+    if list[i] == 4:
+        print(i)
